@@ -1,0 +1,116 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/21-openroad-generatepdn/tt_um_das2225_dna_accel.odb'…
+Reading design constraints file at '/nix/store/ps0r3qpgjh1lqyqacra33rvxsjgkd874-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4
+[INFO] Setting input delay to: 4
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
++ global_placement -density 0.6 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 132.020 136.000 ) um
+[INFO GPL-0036] Movable instances area:       8052.723 um^2
+[INFO GPL-0037] Total instances area:         8668.314 um^2
+[INFO GPL-0035] Pin density area adjust:       849.253 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               912
+[INFO GPL-0007] Movable instances:                 604
+[INFO GPL-0008] Fixed instances:                   308
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    623
+[INFO GPL-0011] Number of pins:                   2223
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 137.945 148.665 ) um
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 132.020 136.000 ) um
+[INFO GPL-0016] Core area:                   15827.680 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                 15827.680 um^2
+[INFO GPL-0017] Fixed instances area:          615.590 um^2
+[INFO GPL-0018] Movable instances area:       8901.976 um^2
+[INFO GPL-0019] Utilization:                    58.519 %
+[INFO GPL-0020] Standard cells area:          8901.976 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 604	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:     14.738 um^2
+[INFO GPL-0025] Ideal bin area:                 24.564 um^2
+[INFO GPL-0026] Ideal bin count:                   644
+[INFO GPL-0027] Total bin area:              15827.680 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       7.906 *  7.820 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9834 |  1.908603e+03 |   +0.00% |  1.71e-14 |      
+       10 |   0.9815 |  1.416276e+03 |  -25.80% |  2.79e-14 |      
+       20 |   0.9753 |  1.400386e+03 |   -1.12% |  4.54e-14 |      
+       30 |   0.9732 |  1.397867e+03 |   -0.18% |  7.40e-14 |      
+       40 |   0.9733 |  1.398347e+03 |   +0.03% |  1.20e-13 |      
+       50 |   0.9742 |  1.399144e+03 |   +0.06% |  1.96e-13 |      
+       60 |   0.9737 |  1.399050e+03 |   -0.01% |  3.20e-13 |      
+       70 |   0.9731 |  1.398918e+03 |   -0.01% |  5.21e-13 |      
+       80 |   0.9726 |  1.399545e+03 |   +0.04% |  8.48e-13 |      
+       90 |   0.9717 |  1.401525e+03 |   +0.14% |  1.38e-12 |      
+      100 |   0.9690 |  1.407103e+03 |   +0.40% |  2.25e-12 |      
+      110 |   0.9653 |  1.425444e+03 |   +1.30% |  3.67e-12 |      
+      120 |   0.9604 |  1.482054e+03 |   +3.97% |  5.97e-12 |      
+      130 |   0.9575 |  1.635887e+03 |  +10.38% |  9.73e-12 |      
+      140 |   0.9419 |  1.909921e+03 |  +16.75% |  1.58e-11 |      
+      150 |   0.9174 |  2.240702e+03 |  +17.32% |  2.58e-11 |      
+      160 |   0.8850 |  2.903675e+03 |  +29.59% |  4.20e-11 |      
+      170 |   0.8524 |  3.496597e+03 |  +20.42% |  6.85e-11 |      
+      180 |   0.8297 |  3.898384e+03 |  +11.49% |  1.12e-10 |      
+      190 |   0.7884 |  4.429556e+03 |  +13.63% |  1.82e-10 |      
+      200 |   0.7528 |  5.029519e+03 |  +13.54% |  2.96e-10 |      
+      210 |   0.7091 |  5.464681e+03 |   +8.65% |  4.82e-10 |      
+      220 |   0.6590 |  6.087211e+03 |  +11.39% |  7.85e-10 |      
+      230 |   0.6240 |  6.664811e+03 |   +9.49% |  1.28e-09 |      
+      240 |   0.5764 |  7.154768e+03 |   +7.35% |  2.08e-09 |      
+      250 |   0.5257 |  7.703537e+03 |   +7.67% |  3.39e-09 |      
+      260 |   0.4794 |  8.208661e+03 |   +6.56% |  5.52e-09 |      
+      270 |   0.4304 |  8.639679e+03 |   +5.25% |  9.00e-09 |      
+      280 |   0.3743 |  8.915818e+03 |   +3.20% |  1.47e-08 |      
+      290 |   0.3238 |  9.027194e+03 |   +1.25% |  2.29e-08 |      
+      300 |   0.2838 |  9.243114e+03 |   +2.39% |  3.38e-08 |      
+      310 |   0.2482 |  9.321560e+03 |   +0.85% |  4.98e-08 |      
+      320 |   0.2209 |  9.410401e+03 |   +0.95% |  7.33e-08 |      
+      330 |   0.1865 |  9.511454e+03 |   +1.07% |  1.08e-07 |      
+      340 |   0.1646 |  9.573576e+03 |   +0.65% |  1.59e-07 |      
+      350 |   0.1384 |  9.673926e+03 |   +1.05% |  2.34e-07 |      
+      360 |   0.1158 |  9.745903e+03 |   +0.74% |  3.45e-07 |      
+      367 |   0.0980 |  9.806588e+03 |          |  4.71e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 367
+[INFO GPL-1002] Placed Cell Area             8901.9764
+[INFO GPL-1003] Available Free Area         15212.0896
+[INFO GPL-1004] Minimum Feasible Density        0.5900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6502
+[INFO GPL-1008]     - For 80% usage of free space: 0.7315
+[INFO GPL-1014] Final placement area: 8901.98 (+0.00%)
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                92     345.33
+  Tap cell                                216     270.26
+  Buffer                                    1       5.00
+  Inverter                                 16      60.06
+  Sequential cell                         135    3547.15
+  Multi-Input combinational cell          452    4440.51
+  Total                                   912    8668.31
+Writing OpenROAD database to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/24-openroad-globalplacementskipio/tt_um_das2225_dna_accel.odb'…
+Writing netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/24-openroad-globalplacementskipio/tt_um_das2225_dna_accel.nl.v'…
+Writing powered netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/24-openroad-globalplacementskipio/tt_um_das2225_dna_accel.pnl.v'…
+Writing layout to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/24-openroad-globalplacementskipio/tt_um_das2225_dna_accel.def'…
+Writing timing constraints to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/24-openroad-globalplacementskipio/tt_um_das2225_dna_accel.sdc'…

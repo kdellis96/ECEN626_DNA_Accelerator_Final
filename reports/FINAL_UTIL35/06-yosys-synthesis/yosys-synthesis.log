@@ -1,0 +1,1929 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/06-yosys-synthesis/synthesis.abc.sdc' for ABC…wtaf
+
+2. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/project.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/project.v' to AST representation.
+Storing AST representation for module `$abstract\tt_um_das2225_dna_accel'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_top.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_top.v' to AST representation.
+Storing AST representation for module `$abstract\spi_top'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite.v' to AST representation.
+Storing AST representation for module `$abstract\spi_lite'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v' to AST representation.
+Storing AST representation for module `$abstract\spi_lite_bit_counter'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v' to AST representation.
+Storing AST representation for module `$abstract\spi_lite_rx'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v' to AST representation.
+Storing AST representation for module `$abstract\spi_lite_tx'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v' to AST representation.
+Storing AST representation for module `$abstract\bioaccel_spi_decoder'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/dna_accelerator_top.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/dna_accelerator_top.v' to AST representation.
+Storing AST representation for module `$abstract\dna_accelerator_top'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v' to AST representation.
+Storing AST representation for module `$abstract\registers'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/comparator.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/comparator.v' to AST representation.
+Storing AST representation for module `$abstract\comparator'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v' to AST representation.
+Storing AST representation for module `$abstract\similarity_engine'.
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v
+Parsing SystemVerilog input from `/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v' to AST representation.
+Storing AST representation for module `$abstract\mutation_counter'.
+Successfully finished Verilog frontend.
+
+14. Executing HIERARCHY pass (managing design hierarchy).
+
+15. Executing AST frontend in derive mode using pre-parsed AST for module `\tt_um_das2225_dna_accel'.
+Generating RTLIL representation for module `\tt_um_das2225_dna_accel'.
+
+15.1. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+
+15.2. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_top'.
+Generating RTLIL representation for module `\spi_top'.
+
+15.3. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+
+15.4. Executing AST frontend in derive mode using pre-parsed AST for module `\dna_accelerator_top'.
+Generating RTLIL representation for module `\dna_accelerator_top'.
+
+15.5. Executing AST frontend in derive mode using pre-parsed AST for module `\bioaccel_spi_decoder'.
+Generating RTLIL representation for module `\bioaccel_spi_decoder'.
+
+15.6. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_lite'.
+Generating RTLIL representation for module `\spi_lite'.
+
+15.7. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+Used module:         \dna_accelerator_top
+Used module:         \bioaccel_spi_decoder
+Used module:         \spi_lite
+
+15.8. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_lite_tx'.
+Generating RTLIL representation for module `\spi_lite_tx'.
+
+15.9. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_lite_rx'.
+Generating RTLIL representation for module `\spi_lite_rx'.
+
+15.10. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_lite_bit_counter'.
+Generating RTLIL representation for module `\spi_lite_bit_counter'.
+
+15.11. Executing AST frontend in derive mode using pre-parsed AST for module `\mutation_counter'.
+Generating RTLIL representation for module `\mutation_counter'.
+
+15.12. Executing AST frontend in derive mode using pre-parsed AST for module `\similarity_engine'.
+Generating RTLIL representation for module `\similarity_engine'.
+
+15.13. Executing AST frontend in derive mode using pre-parsed AST for module `\comparator'.
+Generating RTLIL representation for module `\comparator'.
+
+15.14. Executing AST frontend in derive mode using pre-parsed AST for module `\registers'.
+Generating RTLIL representation for module `\registers'.
+
+15.15. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+Used module:         \dna_accelerator_top
+Used module:             \mutation_counter
+Used module:             \similarity_engine
+Used module:             \comparator
+Used module:             \registers
+Used module:         \bioaccel_spi_decoder
+Used module:         \spi_lite
+Used module:             \spi_lite_tx
+Used module:             \spi_lite_rx
+Used module:             \spi_lite_bit_counter
+
+15.16. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+Used module:         \dna_accelerator_top
+Used module:             \mutation_counter
+Used module:             \similarity_engine
+Used module:             \comparator
+Used module:             \registers
+Used module:         \bioaccel_spi_decoder
+Used module:         \spi_lite
+Used module:             \spi_lite_tx
+Used module:             \spi_lite_rx
+Used module:             \spi_lite_bit_counter
+Removing unused module `$abstract\mutation_counter'.
+Removing unused module `$abstract\similarity_engine'.
+Removing unused module `$abstract\comparator'.
+Removing unused module `$abstract\registers'.
+Removing unused module `$abstract\dna_accelerator_top'.
+Removing unused module `$abstract\bioaccel_spi_decoder'.
+Removing unused module `$abstract\spi_lite_tx'.
+Removing unused module `$abstract\spi_lite_rx'.
+Removing unused module `$abstract\spi_lite_bit_counter'.
+Removing unused module `$abstract\spi_lite'.
+Removing unused module `$abstract\spi_top'.
+Removing unused module `$abstract\tt_um_das2225_dna_accel'.
+Removed 12 unused modules.
+Renaming module tt_um_das2225_dna_accel to tt_um_das2225_dna_accel.
+
+16. Executing ATTRMAP pass (move or copy attributes).
+
+17. Executing TRIBUF pass.
+
+18. Executing HIERARCHY pass (managing design hierarchy).
+
+18.1. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+Used module:         \dna_accelerator_top
+Used module:             \mutation_counter
+Used module:             \similarity_engine
+Used module:             \comparator
+Used module:             \registers
+Used module:         \bioaccel_spi_decoder
+Used module:         \spi_lite
+Used module:             \spi_lite_tx
+Used module:             \spi_lite_rx
+Used module:             \spi_lite_bit_counter
+
+18.2. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Used module:     \spi_top
+Used module:         \dna_accelerator_top
+Used module:             \mutation_counter
+Used module:             \similarity_engine
+Used module:             \comparator
+Used module:             \registers
+Used module:         \bioaccel_spi_decoder
+Used module:         \spi_lite
+Used module:             \spi_lite_tx
+Used module:             \spi_lite_rx
+Used module:             \spi_lite_bit_counter
+Removed 0 unused modules.
+
+19. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+20. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35 in module spi_lite_bit_counter.
+Marked 2 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33 in module spi_lite_rx.
+Marked 2 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28 in module spi_lite_tx.
+Marked 8 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19 in module bioaccel_spi_decoder.
+Marked 1 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184 in module registers.
+Marked 1 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182 in module registers.
+Marked 1 switch rules as full_case in process $proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180 in module registers.
+Removed a total of 0 dead cases.
+
+21. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 4 redundant assignments.
+Promoted 0 assignments to connections.
+
+22. Executing PROC_INIT pass (extract init attributes).
+
+23. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\spi_lite_bit_counter.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35'.
+Found async reset \cs_n in `\spi_lite_bit_counter.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35'.
+Found async reset \rst_n in `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+Found async reset \rst_n in `\spi_lite_tx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28'.
+Found async reset \rst_n in `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+Found async reset \rst_n in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184'.
+Found async reset \rst_n in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182'.
+Found async reset \rst_n in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180'.
+
+24. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~15 debug messages>
+
+25. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\spi_lite_bit_counter.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35'.
+     1/1: $0\cnt[2:0]
+Creating decoders for process `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+     1/3: $0\rx_valid_reg[0:0]
+     2/3: $0\rx_data_reg[7:0]
+     3/3: $0\shift[7:0]
+Creating decoders for process `\spi_lite_tx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28'.
+     1/1: $0\shift[7:0]
+Creating decoders for process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+     1/15: $0\dna_in[15:0] [15:8]
+     2/15: $0\dna_in[15:0] [7:0]
+     3/15: $0\pattern_in[15:0] [7:0]
+     4/15: $0\load_pattern[0:0]
+     5/15: $display$0x558ec1f126e0:225$27_EN
+     6/15: $display$0x558ec1f126e0:215$26_EN
+     7/15: $display$0x558ec1f126e0:207$25_EN
+     8/15: $display$0x558ec1f126e0:197$24_EN
+     9/15: $display$0x558ec1f126e0:190$23_EN
+    10/15: $0\address[3:0]
+    11/15: $0\command[7:0]
+    12/15: $0\state[2:0]
+    13/15: $0\pattern_in[15:0] [15:8]
+    14/15: $0\load_dna[0:0]
+    15/15: $0\tx_data[7:0]
+Creating decoders for process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184'.
+     1/1: $0\position_counter[31:0]
+Creating decoders for process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182'.
+     1/1: $0\dna_register[15:0]
+Creating decoders for process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180'.
+     1/1: $0\pattern_register[15:0]
+
+26. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+27. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\spi_lite_bit_counter.\cnt' using process `\spi_lite_bit_counter.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35'.
+  created $adff cell `$procdff$457' with positive edge clock and positive level reset.
+Creating register for signal `\spi_lite_rx.\shift' using process `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+  created $adff cell `$procdff$462' with positive edge clock and positive level reset.
+Creating register for signal `\spi_lite_rx.\rx_data_reg' using process `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+  created $adff cell `$procdff$467' with positive edge clock and positive level reset.
+Creating register for signal `\spi_lite_rx.\rx_valid_reg' using process `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+  created $adff cell `$procdff$472' with positive edge clock and positive level reset.
+Creating register for signal `\spi_lite_tx.\shift' using process `\spi_lite_tx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28'.
+  created $adff cell `$procdff$477' with negative edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\tx_data' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$482' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\load_pattern' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$487' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\load_dna' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$492' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\pattern_in' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$497' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\dna_in' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$502' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\state' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$507' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\command' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$512' with positive edge clock and positive level reset.
+Creating register for signal `\bioaccel_spi_decoder.\address' using process `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+  created $adff cell `$procdff$517' with positive edge clock and positive level reset.
+Creating register for signal `\registers.\position_counter' using process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184'.
+  created $adff cell `$procdff$522' with positive edge clock and positive level reset.
+Creating register for signal `\registers.\dna_register' using process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182'.
+  created $adff cell `$procdff$527' with positive edge clock and positive level reset.
+Creating register for signal `\registers.\pattern_register' using process `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180'.
+  created $adff cell `$procdff$532' with positive edge clock and positive level reset.
+
+28. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+29. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `spi_lite_bit_counter.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:13$35'.
+Found and cleaned up 2 empty switches in `\spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+Removing empty process `spi_lite_rx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_rx.v:23$33'.
+Found and cleaned up 2 empty switches in `\spi_lite_tx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28'.
+Removing empty process `spi_lite_tx.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_tx.v:14$28'.
+Found and cleaned up 8 empty switches in `\bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+Removing empty process `bioaccel_spi_decoder.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:56$19'.
+Found and cleaned up 1 empty switch in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184'.
+Removing empty process `registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:49$184'.
+Found and cleaned up 1 empty switch in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182'.
+Removing empty process `registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:38$182'.
+Found and cleaned up 1 empty switch in `\registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180'.
+Removing empty process `registers.$proc$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:27$180'.
+Cleaned up 15 empty switches.
+
+30. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_das2225_dna_accel...
+Checking module comparator...
+Checking module similarity_engine...
+Checking module mutation_counter...
+Checking module spi_lite_bit_counter...
+Checking module spi_lite_rx...
+Checking module spi_lite_tx...
+Checking module spi_lite...
+Checking module bioaccel_spi_decoder...
+Checking module dna_accelerator_top...
+Checking module spi_top...
+Checking module registers...
+Found and reported 0 problems.
+
+31. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~1 debug messages>
+Optimizing module comparator.
+<suppressed ~8 debug messages>
+Optimizing module similarity_engine.
+Optimizing module mutation_counter.
+Optimizing module spi_lite_bit_counter.
+<suppressed ~1 debug messages>
+Optimizing module spi_lite_rx.
+<suppressed ~6 debug messages>
+Optimizing module spi_lite_tx.
+<suppressed ~3 debug messages>
+Optimizing module spi_lite.
+Optimizing module bioaccel_spi_decoder.
+<suppressed ~21 debug messages>
+Optimizing module dna_accelerator_top.
+Optimizing module spi_top.
+Optimizing module registers.
+<suppressed ~6 debug messages>
+
+32. Executing FLATTEN pass (flatten design).
+Deleting now unused module comparator.
+Deleting now unused module similarity_engine.
+Deleting now unused module mutation_counter.
+Deleting now unused module spi_lite_bit_counter.
+Deleting now unused module spi_lite_rx.
+Deleting now unused module spi_lite_tx.
+Deleting now unused module spi_lite.
+Deleting now unused module bioaccel_spi_decoder.
+Deleting now unused module dna_accelerator_top.
+Deleting now unused module spi_top.
+Deleting now unused module registers.
+<suppressed ~11 debug messages>
+
+33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+34. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 23 unused cells and 185 unused wires.
+<suppressed ~24 debug messages>
+
+35. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+36. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 311 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 261 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~150 debug messages>
+Removed a total of 50 cells.
+
+37. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+38. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+    New ctrl vector for $pmux cell $flatten\u_spi_top.\u_decoder.$procmux$268: $auto$opt_reduce.cc:137:opt_pmux$545
+    New ctrl vector for $pmux cell $flatten\u_spi_top.\u_decoder.$procmux$379: { $auto$opt_reduce.cc:137:opt_pmux$547 $flatten\u_spi_top.\u_decoder.$procmux$380_CMP }
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 2 changes.
+
+39. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 263 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 261 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 260 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 259 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 258 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+40. Executing OPT_DFF pass (perform DFF optimizations).
+
+41. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 0 unused cells and 55 unused wires.
+<suppressed ~1 debug messages>
+
+42. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+43. Rerunning OPT passes. (Maybe there is more to do…)
+
+44. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~91 debug messages>
+
+45. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+46. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 258 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+47. Executing OPT_DFF pass (perform DFF optimizations).
+
+48. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+49. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+50. Executing FSM pass (extract and optimize FSM).
+
+50.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register tt_um_das2225_dna_accel.u_spi_top.u_decoder.state.
+
+50.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_spi_top.u_decoder.state' from module `\tt_um_das2225_dna_accel'.
+  found $adff cell for state register: $flatten\u_spi_top.\u_decoder.$procdff$507
+  root of input selection tree: $flatten\u_spi_top.\u_decoder.$0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \ui_in [0]
+  found ctrl input: \u_spi_top.u_spi.u_rx.rx_valid_reg
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$procmux$207_CMP
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$procmux$370_CMP
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$procmux$348_CMP
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$procmux$361_CMP
+  found state code: 3'100
+  found state code: 3'011
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:123$21_Y
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:130$22_Y
+  found state code: 3'101
+  found state code: 3'010
+  found ctrl input: $flatten\u_spi_top.\u_decoder.$procmux$380_CMP
+  found ctrl input: $auto$opt_reduce.cc:137:opt_pmux$547
+  found state code: 3'001
+  found ctrl output: $flatten\u_spi_top.\u_decoder.$procmux$207_CMP
+  found ctrl output: $flatten\u_spi_top.\u_decoder.$procmux$211_CMP
+  found ctrl output: $flatten\u_spi_top.\u_decoder.$procmux$348_CMP
+  found ctrl output: $flatten\u_spi_top.\u_decoder.$procmux$361_CMP
+  found ctrl output: $flatten\u_spi_top.\u_decoder.$procmux$370_CMP
+  ctrl inputs: { \u_spi_top.u_spi.u_rx.rx_valid_reg $flatten\u_spi_top.\u_decoder.$procmux$380_CMP $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:130$22_Y $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:123$21_Y \ui_in [0] $auto$opt_reduce.cc:137:opt_pmux$547 }
+  ctrl outputs: { $flatten\u_spi_top.\u_decoder.$procmux$370_CMP $flatten\u_spi_top.\u_decoder.$procmux$361_CMP $flatten\u_spi_top.\u_decoder.$procmux$348_CMP $flatten\u_spi_top.\u_decoder.$procmux$211_CMP $flatten\u_spi_top.\u_decoder.$procmux$207_CMP $flatten\u_spi_top.\u_decoder.$0\state[2:0] }
+  transition:      3'000 6'0---0- ->      3'000 8'01000000
+  transition:      3'000 6'10--00 ->      3'000 8'01000000
+  transition:      3'000 6'1---01 ->      3'001 8'01000001
+  transition:      3'000 6'11--0- ->      3'100 8'01000100
+  transition:      3'000 6'----1- ->      3'000 8'01000000
+  transition:      3'100 6'0---0- ->      3'100 8'00001100
+  transition:      3'100 6'1---0- ->      3'100 8'00001100
+  transition:      3'100 6'----1- ->      3'000 8'00001000
+  transition:      3'010 6'0---0- ->      3'010 8'00010010
+  transition:      3'010 6'1---0- ->      3'000 8'00010000
+  transition:      3'010 6'----1- ->      3'000 8'00010000
+  transition:      3'001 6'0---0- ->      3'001 8'00100001
+  transition:      3'001 6'1-000- ->      3'000 8'00100000
+  transition:      3'001 6'1-100- ->      3'101 8'00100101
+  transition:      3'001 6'1--10- ->      3'010 8'00100010
+  transition:      3'001 6'----1- ->      3'000 8'00100000
+  transition:      3'101 6'0---0- ->      3'101 8'10000101
+  transition:      3'101 6'1---0- ->      3'011 8'10000011
+  transition:      3'101 6'----1- ->      3'000 8'10000000
+  transition:      3'011 6'0---0- ->      3'011 8'00000011
+  transition:      3'011 6'1---0- ->      3'000 8'00000000
+  transition:      3'011 6'----1- ->      3'000 8'00000000
+
+50.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_spi_top.u_decoder.state$548' from module `\tt_um_das2225_dna_accel'.
+  Merging pattern 6'0---0- and 6'1---0- from group (1 1 8'00001100).
+  Merging pattern 6'1---0- and 6'0---0- from group (1 1 8'00001100).
+
+50.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 12 unused cells and 12 unused wires.
+<suppressed ~13 debug messages>
+
+50.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_spi_top.u_decoder.state$548' from module `\tt_um_das2225_dna_accel'.
+  Removing unused output signal $flatten\u_spi_top.\u_decoder.$0\state[2:0] [0].
+  Removing unused output signal $flatten\u_spi_top.\u_decoder.$0\state[2:0] [1].
+  Removing unused output signal $flatten\u_spi_top.\u_decoder.$0\state[2:0] [2].
+  Removing unused output signal $flatten\u_spi_top.\u_decoder.$procmux$370_CMP.
+
+50.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_spi_top.u_decoder.state$548' from module `\tt_um_das2225_dna_accel' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> -----1
+  100 -> ----1-
+  010 -> ---1--
+  001 -> --1---
+  101 -> -1----
+  011 -> 1-----
+
+50.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_spi_top.u_decoder.state$548' from module `tt_um_das2225_dna_accel':
+-------------------------------------
+
+  Information on FSM $fsm$\u_spi_top.u_decoder.state$548 (\u_spi_top.u_decoder.state):
+
+  Number of input signals:    6
+  Number of output signals:   4
+  Number of state bits:       6
+
+  Input signals:
+    0: $auto$opt_reduce.cc:137:opt_pmux$547
+    1: \ui_in [0]
+    2: $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:123$21_Y
+    3: $flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:130$22_Y
+    4: $flatten\u_spi_top.\u_decoder.$procmux$380_CMP
+    5: \u_spi_top.u_spi.u_rx.rx_valid_reg
+
+  Output signals:
+    0: $flatten\u_spi_top.\u_decoder.$procmux$207_CMP
+    1: $flatten\u_spi_top.\u_decoder.$procmux$211_CMP
+    2: $flatten\u_spi_top.\u_decoder.$procmux$348_CMP
+    3: $flatten\u_spi_top.\u_decoder.$procmux$361_CMP
+
+  State encoding:
+    0:   6'-----1  <RESET STATE>
+    1:   6'----1-
+    2:   6'---1--
+    3:   6'--1---
+    4:   6'-1----
+    5:   6'1-----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 6'10--00   ->     0 4'1000
+      1:     0 6'0---0-   ->     0 4'1000
+      2:     0 6'----1-   ->     0 4'1000
+      3:     0 6'11--0-   ->     1 4'1000
+      4:     0 6'1---01   ->     3 4'1000
+      5:     1 6'----1-   ->     0 4'0001
+      6:     1 6'----0-   ->     1 4'0001
+      7:     2 6'1---0-   ->     0 4'0010
+      8:     2 6'----1-   ->     0 4'0010
+      9:     2 6'0---0-   ->     2 4'0010
+     10:     3 6'1-000-   ->     0 4'0100
+     11:     3 6'----1-   ->     0 4'0100
+     12:     3 6'1--10-   ->     2 4'0100
+     13:     3 6'0---0-   ->     3 4'0100
+     14:     3 6'1-100-   ->     4 4'0100
+     15:     4 6'----1-   ->     0 4'0000
+     16:     4 6'0---0-   ->     4 4'0000
+     17:     4 6'1---0-   ->     5 4'0000
+     18:     5 6'1---0-   ->     0 4'0000
+     19:     5 6'----1-   ->     0 4'0000
+     20:     5 6'0---0-   ->     5 4'0000
+
+-------------------------------------
+
+50.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_spi_top.u_decoder.state$548' from module `\tt_um_das2225_dna_accel'.
+
+51. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~7 debug messages>
+
+52. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 282 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 277 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+53. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~84 debug messages>
+
+54. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+55. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 277 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+56. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_spi_top.\u_spi.\u_tx.$procdff$477 ($adff) from module tt_um_das2225_dna_accel (D = $flatten\u_spi_top.\u_spi.\u_tx.$0\shift[7:0], Q = \u_spi_top.u_spi.u_tx.shift).
+Adding EN signal on $flatten\u_spi_top.\u_spi.\u_rx.$procdff$467 ($adff) from module tt_um_das2225_dna_accel (D = { \u_spi_top.u_spi.u_rx.shift [6:0] \ui_in [1] }, Q = \u_spi_top.u_spi.u_rx.rx_data_reg).
+Adding EN signal on $flatten\u_spi_top.\u_spi.\u_rx.$procdff$462 ($adff) from module tt_um_das2225_dna_accel (D = { \u_spi_top.u_spi.u_rx.shift [6:0] \ui_in [1] }, Q = \u_spi_top.u_spi.u_rx.shift).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$517 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_spi.u_rx.rx_data_reg [3:0], Q = \u_spi_top.u_decoder.address).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$512 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_spi.u_rx.rx_data_reg, Q = \u_spi_top.u_decoder.command).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$502 ($adff) from module tt_um_das2225_dna_accel (D = $flatten\u_spi_top.\u_decoder.$procmux$206_Y, Q = \u_spi_top.u_decoder.dna_in [15:8]).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$502 ($adff) from module tt_um_das2225_dna_accel (D = $flatten\u_spi_top.\u_decoder.$procmux$218_Y, Q = \u_spi_top.u_decoder.dna_in [7:0]).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$497 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_spi.u_rx.rx_data_reg, Q = \u_spi_top.u_decoder.pattern_in [7:0]).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$497 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_spi.u_rx.rx_data_reg, Q = \u_spi_top.u_decoder.pattern_in [15:8]).
+Adding EN signal on $flatten\u_spi_top.\u_decoder.$procdff$482 ($adff) from module tt_um_das2225_dna_accel (D = $flatten\u_spi_top.\u_decoder.$procmux$424_Y, Q = \u_spi_top.u_decoder.tx_data).
+Adding EN signal on $flatten\u_spi_top.\u_accelerator.\reg_block.$procdff$532 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_decoder.pattern_in, Q = \u_spi_top.u_accelerator.reg_block.pattern_register).
+Adding EN signal on $flatten\u_spi_top.\u_accelerator.\reg_block.$procdff$527 ($adff) from module tt_um_das2225_dna_accel (D = \u_spi_top.u_decoder.dna_in, Q = \u_spi_top.u_accelerator.reg_block.dna_register).
+Adding EN signal on $flatten\u_spi_top.\u_accelerator.\reg_block.$procdff$522 ($adff) from module tt_um_das2225_dna_accel (D = $flatten\u_spi_top.\u_accelerator.\reg_block.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:54$186_Y, Q = \u_spi_top.u_accelerator.reg_block.position_counter).
+
+57. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 29 unused cells and 41 unused wires.
+<suppressed ~30 debug messages>
+
+58. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~2 debug messages>
+
+59. Rerunning OPT passes. (Maybe there is more to do…)
+
+60. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+61. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+62. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 272 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 263 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+63. Executing OPT_DFF pass (perform DFF optimizations).
+
+64. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+65. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+66. Rerunning OPT passes. (Maybe there is more to do…)
+
+67. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+68. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+69. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 263 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+70. Executing OPT_DFF pass (perform DFF optimizations).
+
+71. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+72. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+73. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell tt_um_das2225_dna_accel.$auto$opt_dff.cc:235:make_patterns_logic$657 ($ne).
+Removed top 1 bits (of 2) from port B of cell tt_um_das2225_dna_accel.$auto$opt_dff.cc:235:make_patterns_logic$648 ($ne).
+Removed top 1 bits (of 8) from FF cell tt_um_das2225_dna_accel.$auto$ff.cc:337:slice$633 ($adffe).
+Removed top 1 bits (of 2) from port B of cell tt_um_das2225_dna_accel.$auto$opt_dff.cc:235:make_patterns_logic$627 ($ne).
+Removed top 3 bits (of 5) from port A of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117 ($add).
+Removed top 2 bits (of 5) from port Y of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117 ($add).
+Removed top 31 bits (of 32) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\reg_block.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:54$186 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$122 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$121 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$120 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$119 ($add).
+Removed top 2 bits (of 5) from port A of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118 ($add).
+Removed top 3 bits (of 5) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118 ($add).
+Removed top 1 bits (of 5) from port Y of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118 ($add).
+Removed top 2 bits (of 4) from port Y of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$110 ($add).
+Removed top 2 bits (of 4) from port Y of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$103 ($add).
+Removed top 2 bits (of 4) from port Y of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$96 ($add).
+Removed top 7 bits (of 8) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:123$21 ($eq).
+Removed top 6 bits (of 8) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$eq$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_decoder.v:130$22 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$210_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$223_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$255_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$380_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$381_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$382_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$431_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$432_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$433_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_decoder.$procmux$434_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_spi.\u_cnt.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:16$37 ($add).
+Removed top 2 bits (of 4) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$96_Y.
+Removed top 2 bits (of 4) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$103_Y.
+Removed top 2 bits (of 4) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$110_Y.
+Removed top 2 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117_Y.
+Removed top 1 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118_Y.
+Removed top 1 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$119_Y.
+Removed top 1 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$120_Y.
+Removed top 1 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$121_Y.
+Removed top 1 bits (of 5) from wire tt_um_das2225_dna_accel.$flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$122_Y.
+
+74. Executing PEEPOPT pass (run peephole optimizers).
+
+75. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+76. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module tt_um_das2225_dna_accel:
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$100 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$101 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$102 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$96 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$97 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$98 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$99 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$103 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$104 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$105 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$106 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$107 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$108 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$110 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$111 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$112 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$113 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$114 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$115 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\reg_block.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:54$186 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$119 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$120 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$121 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$122 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123 ($add).
+  creating $macc model for $flatten\u_spi_top.\u_spi.\u_cnt.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:16$37 ($add).
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$122 into $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$121 into $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$120 into $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$119 into $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$117 into $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$115 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$114 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$113 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$112 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$111 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$108 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$107 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$106 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$105 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$104 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$98 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$99.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$97 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$99.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$101 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$102.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$100 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$102.
+  merging $macc model for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$99 into $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$102.
+  creating $alu model for $macc $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$103.
+  creating $alu model for $macc $flatten\u_spi_top.\u_spi.\u_cnt.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:16$37.
+  creating $alu model for $macc $flatten\u_spi_top.\u_accelerator.\reg_block.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:54$186.
+  creating $alu model for $macc $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$96.
+  creating $alu model for $macc $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$110.
+  creating $macc cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$116: $auto$alumacc.cc:382:replace_macc$691
+  creating $macc cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$109: $auto$alumacc.cc:382:replace_macc$692
+  creating $macc cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$102: $auto$alumacc.cc:382:replace_macc$693
+  creating $macc cell for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$118: $auto$alumacc.cc:382:replace_macc$694
+  creating $macc cell for $flatten\u_spi_top.\u_accelerator.\sim.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/similarity.v:42$123: $auto$alumacc.cc:382:replace_macc$695
+  creating $alu cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:76$110: $auto$alumacc.cc:512:replace_alu$696
+  creating $alu cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:70$96: $auto$alumacc.cc:512:replace_alu$699
+  creating $alu cell for $flatten\u_spi_top.\u_accelerator.\reg_block.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/registers.v:54$186: $auto$alumacc.cc:512:replace_alu$702
+  creating $alu cell for $flatten\u_spi_top.\u_spi.\u_cnt.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/spi_lite_bit_counter.v:16$37: $auto$alumacc.cc:512:replace_alu$705
+  creating $alu cell for $flatten\u_spi_top.\u_accelerator.\mcount.$add$/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/mutation_counter.v:73$103: $auto$alumacc.cc:512:replace_alu$708
+  created 5 $alu and 5 $macc cells.
+
+77. Executing SHARE pass (SAT-based resource sharing).
+
+78. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+79. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 263 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+80. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+81. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+82. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 263 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+83. Executing OPT_DFF pass (perform DFF optimizations).
+
+84. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 20 unused cells and 20 unused wires.
+<suppressed ~21 debug messages>
+
+85. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+86. Rerunning OPT passes. (Maybe there is more to do…)
+
+87. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+88. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+89. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 243 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+90. Executing OPT_DFF pass (perform DFF optimizations).
+
+91. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+92. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+93. Executing MEMORY pass.
+
+93.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+93.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+93.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+93.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+93.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+93.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+93.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+93.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+93.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+93.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+94. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+95. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~24 debug messages>
+
+96. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 234 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+97. Executing OPT_DFF pass (perform DFF optimizations).
+
+98. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+99. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+100. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+101. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 234 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+102. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+103. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+104. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 234 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+105. Executing OPT_SHARE pass.
+
+106. Executing OPT_DFF pass (perform DFF optimizations).
+
+107. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+108. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+109. Executing TECHMAP pass (map to technology primitives).
+
+109.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+109.2. Continuing TECHMAP pass.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add $auto$wreduce.cc:514:run$686 [3:0] (4 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score7 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score6 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score5 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score4 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score3 (2 bits, unsigned)
+  packed 3 (2) bits / 1 words into adder tree
+  add \u_spi_top.u_accelerator.mcount.score0 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score2 (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.score1 (2 bits, unsigned)
+  add $auto$wreduce.cc:514:run$682 [1:0] (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact7 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact6 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact5 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact4 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact3 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_exact2 (1 bits, unsigned)
+  packed 3 (3) bits / 3 words into adder tree
+  add $auto$wreduce.cc:514:run$683 [1:0] (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans7 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans6 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans5 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans4 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans3 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_trans2 (1 bits, unsigned)
+  packed 3 (3) bits / 3 words into adder tree
+  add $auto$wreduce.cc:514:run$684 [1:0] (2 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv7 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv6 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv5 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv4 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv3 (1 bits, unsigned)
+  add \u_spi_top.u_accelerator.mcount.is_tv2 (1 bits, unsigned)
+  packed 3 (3) bits / 3 words into adder tree
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$8cb56ea4af20bc5206a0050d3126d66b7cc022cc\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod$740b056ede97228d3eae64ea2fdc81f0a33e0fe7\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1479 debug messages>
+
+110. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~760 debug messages>
+
+111. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 961 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 904 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 887 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~222 debug messages>
+Removed a total of 74 cells.
+
+112. Executing OPT_DFF pass (perform DFF optimizations).
+
+113. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 118 unused cells and 819 unused wires.
+<suppressed ~119 debug messages>
+
+114. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+115. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 769 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+116. Executing OPT_DFF pass (perform DFF optimizations).
+
+117. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+118. Executing ABC pass (technology mapping using ABC).
+
+118.1. Extracting gate netlist of module `\tt_um_das2225_dna_accel' to `<abc-temp-dir>/input.blif'..
+
+118.1.1. Executed ABC.
+Extracted 618 gates and 722 wires to a netlist network with 103 inputs and 66 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-MwRz05/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+118.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       37
+ABC RESULTS:            ANDNOT cells:      176
+ABC RESULTS:               MUX cells:       17
+ABC RESULTS:              NAND cells:       26
+ABC RESULTS:               NOR cells:       25
+ABC RESULTS:               NOT cells:       13
+ABC RESULTS:                OR cells:      117
+ABC RESULTS:             ORNOT cells:       32
+ABC RESULTS:              XNOR cells:       29
+ABC RESULTS:               XOR cells:       66
+ABC RESULTS:        internal signals:      553
+ABC RESULTS:           input signals:      103
+ABC RESULTS:          output signals:       66
+Removing temp directory.
+Removing global temp directory.
+
+119. Executing OPT pass (performing simple optimizations).
+
+119.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+<suppressed ~2 debug messages>
+
+119.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 689 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 674 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Computing hashes of 673 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+119.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+119.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 0 unused cells and 563 unused wires.
+<suppressed ~109 debug messages>
+
+119.5. Finished fast OPT passes.
+
+120. Executing HIERARCHY pass (managing design hierarchy).
+
+120.1. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+
+120.2. Analyzing design hierarchy..
+Top module:  \tt_um_das2225_dna_accel
+Removed 0 unused modules.
+
+121. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_das2225_dna_accel...
+Found and reported 0 problems.
+
+122. Printing statistics.
+
+=== tt_um_das2225_dna_accel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      588 wires
+     1162 wire bits
+       88 public wires
+      589 public wire bits
+        8 ports
+       43 port bits
+      673 cells
+      170   $_ANDNOT_
+       31   $_AND_
+        8   $_DFFE_NN0P_
+        7   $_DFFE_PN0N_
+      108   $_DFFE_PN0P_
+        8   $_DFF_PN0_
+        1   $_DFF_PN1_
+        3   $_DFF_PP0_
+       17   $_MUX_
+       25   $_NAND_
+       24   $_NOR_
+       12   $_NOT_
+       31   $_ORNOT_
+      117   $_OR_
+       29   $_XNOR_
+       66   $_XOR_
+        5   $print
+       11   $scopeinfo
+
+123. Executing OPT pass (performing simple optimizations).
+
+123.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+123.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 668 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+123.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+123.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+123.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 668 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+123.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+123.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 15 unused cells and 15 unused wires.
+<suppressed ~16 debug messages>
+
+123.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+123.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+123.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_das2225_dna_accel..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+123.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_das2225_dna_accel.
+Performed a total of 0 changes.
+
+123.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_das2225_dna_accel'.
+Computing hashes of 653 cells of `\tt_um_das2225_dna_accel'.
+Finding duplicate cells in `\tt_um_das2225_dna_accel'.
+Removed a total of 0 cells.
+
+123.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+123.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+
+123.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_das2225_dna_accel.
+
+123.16. Finished fast OPT passes. (There is nothing left to do.)
+
+124. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 11 unused cells and 63 unused wires.
+<suppressed ~74 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/tmp/121e3354736243cd94cb125779cedfa2.lib ",
+   "modules": {
+      "\\tt_um_das2225_dna_accel": {
+         "num_wires":         510,
+         "num_wire_bits":     754,
+         "num_pub_wires":     25,
+         "num_pub_wire_bits": 196,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         642,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 166,
+            "$_AND_": 31,
+            "$_DFFE_NN0P_": 8,
+            "$_DFFE_PN0N_": 7,
+            "$_DFFE_PN0P_": 108,
+            "$_DFF_PN0_": 8,
+            "$_DFF_PN1_": 1,
+            "$_DFF_PP0_": 3,
+            "$_MUX_": 17,
+            "$_NAND_": 22,
+            "$_NOR_": 24,
+            "$_NOT_": 11,
+            "$_ORNOT_": 31,
+            "$_OR_": 110,
+            "$_XNOR_": 29,
+            "$_XOR_": 66
+         }
+      }
+   },
+      "design": {
+         "num_wires":         510,
+         "num_wire_bits":     754,
+         "num_pub_wires":     25,
+         "num_pub_wire_bits": 196,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         642,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 166,
+            "$_AND_": 31,
+            "$_DFFE_NN0P_": 8,
+            "$_DFFE_PN0N_": 7,
+            "$_DFFE_PN0P_": 108,
+            "$_DFF_PN0_": 8,
+            "$_DFF_PN1_": 1,
+            "$_DFF_PP0_": 3,
+            "$_MUX_": 17,
+            "$_NAND_": 22,
+            "$_NOR_": 24,
+            "$_NOT_": 11,
+            "$_ORNOT_": 31,
+            "$_OR_": 110,
+            "$_XNOR_": 29,
+            "$_XOR_": 66
+         }
+      }
+}
+
+125. Printing statistics.
+
+=== tt_um_das2225_dna_accel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      510 wires
+      754 wire bits
+       25 public wires
+      196 public wire bits
+        8 ports
+       43 port bits
+      642 cells
+      166   $_ANDNOT_
+       31   $_AND_
+        8   $_DFFE_NN0P_
+        7   $_DFFE_PN0N_
+      108   $_DFFE_PN0P_
+        8   $_DFF_PN0_
+        1   $_DFF_PN1_
+        3   $_DFF_PP0_
+       17   $_MUX_
+       22   $_NAND_
+       24   $_NOR_
+       11   $_NOT_
+       31   $_ORNOT_
+      110   $_OR_
+       29   $_XNOR_
+       66   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_NN0P_ is unknown!
+   Area for cell type $_DFFE_PN0N_ is unknown!
+   Area for cell type $_DFFE_PN0P_ is unknown!
+   Area for cell type $_DFF_PN0_ is unknown!
+   Area for cell type $_DFF_PN1_ is unknown!
+   Area for cell type $_DFF_PP0_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+126. Executing TECHMAP pass (map to technology primitives).
+
+126.1. Executing Verilog-2005 frontend: /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+126.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+127. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+128. Executing TECHMAP pass (map to technology primitives).
+
+128.1. Executing Verilog-2005 frontend: /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+128.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+129. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+130. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+130.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\tt_um_das2225_dna_accel':
+  mapped 134 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_2 cells.
+  mapped 1 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/tmp/121e3354736243cd94cb125779cedfa2.lib ",
+   "modules": {
+      "\\tt_um_das2225_dna_accel": {
+         "num_wires":         644,
+         "num_wire_bits":     888,
+         "num_pub_wires":     25,
+         "num_pub_wire_bits": 196,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         776,
+         "num_submodules":       0,
+         "area":              3547.152000,
+         "sequential_area":    3547.152000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 166,
+            "$_AND_": 31,
+            "$_MUX_": 140,
+            "$_NAND_": 22,
+            "$_NOR_": 24,
+            "$_NOT_": 22,
+            "$_ORNOT_": 31,
+            "$_OR_": 110,
+            "$_XNOR_": 29,
+            "$_XOR_": 66,
+            "sky130_fd_sc_hd__dfrtp_2": 134,
+            "sky130_fd_sc_hd__dfstp_2": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         644,
+         "num_wire_bits":     888,
+         "num_pub_wires":     25,
+         "num_pub_wire_bits": 196,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         776,
+         "num_submodules":       0,
+         "area":              3547.152000,
+         "sequential_area":    3547.152000,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 166,
+            "$_AND_": 31,
+            "$_MUX_": 140,
+            "$_NAND_": 22,
+            "$_NOR_": 24,
+            "$_NOT_": 22,
+            "$_ORNOT_": 31,
+            "$_OR_": 110,
+            "$_XNOR_": 29,
+            "$_XOR_": 66,
+            "sky130_fd_sc_hd__dfrtp_2": 134,
+            "sky130_fd_sc_hd__dfstp_2": 1
+         }
+      }
+}
+
+131. Printing statistics.
+
+=== tt_um_das2225_dna_accel ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      644        - wires
+      888        - wire bits
+       25        - public wires
+      196        - public wire bits
+        8        - ports
+       43        - port bits
+      776 3.55E+03 cells
+      166        -   $_ANDNOT_
+       31        -   $_AND_
+      140        -   $_MUX_
+       22        -   $_NAND_
+       24        -   $_NOR_
+       22        -   $_NOT_
+       31        -   $_ORNOT_
+      110        -   $_OR_
+       29        -   $_XNOR_
+       66        -   $_XOR_
+      134 3.52E+03   sky130_fd_sc_hd__dfrtp_2
+        1   26.275   sky130_fd_sc_hd__dfstp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\tt_um_das2225_dna_accel': 3547.152000
+     of which used for sequential elements: 3547.152000 (100.00%)
+
+[INFO] Using generated ABC script '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/06-yosys-synthesis/AREA_0.abc'…
+
+132. Executing ABC pass (technology mapping using ABC).
+
+132.1. Extracting gate netlist of module `\tt_um_das2225_dna_accel' to `/tmp/yosys-abc-sKdtv4/input.blif'..
+
+132.1.1. Executed ABC.
+Extracted 641 gates and 780 wires to a netlist network with 139 inputs and 146 outputs.
+Running ABC script: /tmp/yosys-abc-sKdtv4/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-sKdtv4/abc.script"
+ABC: + read_blif /tmp/yosys-abc-sKdtv4/input.blif 
+ABC: + read_lib -w /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/tmp/121e3354736243cd94cb125779cedfa2.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/tmp/121e3354736243cd94cb125779cedfa2.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.05 sec
+ABC: Memory =    9.54 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2/Y".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: Cannot find the default PI driving cell (sky130_fd_sc_hd__inv_2/Y) in the library.
+ABC: WireLoad = "none"  Gates =    445 (  3.6 %)   Cap = 15.0 ff (  7.6 %)   Area =     4414.23 ( 69.2 %)   Delay =  4287.10 ps  (  6.3 %)               
+ABC: Path  0 --      77 : 0    2 pi                       A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  11.0 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     463 : 2    7 sky130_fd_sc_hd__xor2_2  A =  16.27  Df = 294.4  -96.1 ps  S = 336.6 ps  Cin =  8.6 ff  Cout =  25.0 ff  Cmax = 130.0 ff  G =  278  
+ABC: Path  2 --     509 : 2    4 sky130_fd_sc_hd__or2_2   A =   6.26  Df = 565.4  -39.5 ps  S = 103.7 ps  Cin =  1.5 ff  Cout =  17.7 ff  Cmax = 299.4 ff  G = 1170  
+ABC: Path  3 --     572 : 3    3 sky130_fd_sc_hd__or3_2   A =   7.51  Df =1077.8 -354.7 ps  S =  96.8 ps  Cin =  1.5 ff  Cout =   8.6 ff  Cmax = 310.4 ff  G =  548  
+ABC: Path  4 --     575 : 3    2 sky130_fd_sc_hd__a21o_2  A =   8.76  Df =1292.9 -443.0 ps  S =  50.5 ps  Cin =  2.4 ff  Cout =   7.1 ff  Cmax = 309.5 ff  G =  289  
+ABC: Path  5 --     577 : 3    2 sky130_fd_sc_hd__a21o_2  A =   8.76  Df =1509.3 -193.1 ps  S =  51.0 ps  Cin =  2.4 ff  Cout =   7.2 ff  Cmax = 309.5 ff  G =  289  
+ABC: Path  6 --     579 : 3    2 sky130_fd_sc_hd__a21bo_2 A =  10.01  Df =1728.5 -191.8 ps  S =  53.8 ps  Cin =  2.0 ff  Cout =   7.0 ff  Cmax = 288.4 ff  G =  333  
+ABC: Path  7 --     582 : 3    2 sky130_fd_sc_hd__a21o_2  A =   8.76  Df =1945.4 -176.1 ps  S =  50.5 ps  Cin =  2.4 ff  Cout =   7.1 ff  Cmax = 309.5 ff  G =  289  
+ABC: Path  8 --     584 : 3    2 sky130_fd_sc_hd__a21o_2  A =   8.76  Df =2160.4 -203.7 ps  S =  47.9 ps  Cin =  2.4 ff  Cout =   6.6 ff  Cmax = 309.5 ff  G =  269  
+ABC: Path  9 --     586 : 3    3 sky130_fd_sc_hd__and3_2  A =   7.51  Df =2365.4 -137.0 ps  S =  69.3 ps  Cin =  1.5 ff  Cout =   8.4 ff  Cmax = 309.5 ff  G =  539  
+ABC: Path 10 --     588 : 3    3 sky130_fd_sc_hd__or3_2   A =   7.51  Df =2834.7 -384.5 ps  S =  93.7 ps  Cin =  1.5 ff  Cout =   7.7 ff  Cmax = 310.4 ff  G =  492  
+ABC: Path 11 --     624 : 2    2 sky130_fd_sc_hd__and2b_2 A =   8.76  Df =3073.8 -449.3 ps  S =  82.5 ps  Cin =  1.6 ff  Cout =  13.2 ff  Cmax = 310.4 ff  G =  795  
+ABC: Path 12 --     626 : 2    3 sky130_fd_sc_hd__xor2_2  A =  16.27  Df =3241.3 -401.5 ps  S = 215.3 ps  Cin =  8.6 ff  Cout =  13.8 ff  Cmax = 130.0 ff  G =  154  
+ABC: Path 13 --     628 : 2    1 sky130_fd_sc_hd__nor2_2  A =   6.26  Df =3335.5 -440.6 ps  S =  52.9 ps  Cin =  4.4 ff  Cout =   1.5 ff  Cmax = 141.9 ff  G =   31  
+ABC: Path 14 --     630 : 3    1 sky130_fd_sc_hd__and3b_2 A =  10.01  Df =3525.0  -70.0 ps  S =  37.3 ps  Cin =  1.5 ff  Cout =   1.5 ff  Cmax = 309.5 ff  G =   99  
+ABC: Path 15 --     644 : 3    1 sky130_fd_sc_hd__or3b_2  A =   8.76  Df =3970.8 -419.2 ps  S =  72.9 ps  Cin =  1.5 ff  Cout =   2.5 ff  Cmax = 269.2 ff  G =  153  
+ABC: Path 16 --     645 : 4    1 sky130_fd_sc_hd__a22o_2  A =  10.01  Df =4287.1 -504.8 ps  S = 179.8 ps  Cin =  2.3 ff  Cout =  33.4 ff  Cmax = 301.2 ff  G = 1424  
+ABC: Start-point = pi76 (\u_spi_top.u_accelerator.comp.dna [0]).  End-point = po105 ($auto$rtlil.cc:3583:MuxGate$3885).
+ABC: netlist                       : i/o =  139/  146  lat =    0  nd =   445  edge =   1213  area =4414.84  delay =16.00  lev = 16
+ABC: + write_blif /tmp/yosys-abc-sKdtv4/output.blif 
+
+132.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a311o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:      115
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       45
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:       27
+ABC RESULTS:        internal signals:      495
+ABC RESULTS:           input signals:      139
+ABC RESULTS:          output signals:      146
+Removing temp directory.
+Removing global temp directory.
+
+133. Executing SETUNDEF pass (replace undef values with defined constants).
+
+134. Executing HILOMAP pass (mapping to constant drivers).
+
+135. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+136. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_das2225_dna_accel..
+Removed 1 unused cells and 873 unused wires.
+<suppressed ~20 debug messages>
+
+137. Executing INSBUF pass (insert buffer cells for connected wires).
+Add tt_um_das2225_dna_accel/$auto$insbuf.cc:97:execute$4460: \miso -> \uo_out [0]
+
+138. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_das2225_dna_accel...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/tmp/121e3354736243cd94cb125779cedfa2.lib ",
+   "modules": {
+      "\\tt_um_das2225_dna_accel": {
+         "num_wires":         588,
+         "num_wire_bits":     623,
+         "num_pub_wires":     143,
+         "num_pub_wire_bits": 178,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         604,
+         "num_submodules":       0,
+         "area":              8052.723200,
+         "sequential_area":    3547.152000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 2,
+            "sky130_fd_sc_hd__a211o_2": 6,
+            "sky130_fd_sc_hd__a21bo_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 14,
+            "sky130_fd_sc_hd__a21oi_2": 14,
+            "sky130_fd_sc_hd__a221o_2": 4,
+            "sky130_fd_sc_hd__a22o_2": 14,
+            "sky130_fd_sc_hd__a2bb2o_2": 4,
+            "sky130_fd_sc_hd__a311o_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 5,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__a32oi_2": 1,
+            "sky130_fd_sc_hd__and2_2": 17,
+            "sky130_fd_sc_hd__and2b_2": 4,
+            "sky130_fd_sc_hd__and3_2": 12,
+            "sky130_fd_sc_hd__and3b_2": 4,
+            "sky130_fd_sc_hd__and4_2": 1,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 4,
+            "sky130_fd_sc_hd__buf_2": 1,
+            "sky130_fd_sc_hd__conb_1": 23,
+            "sky130_fd_sc_hd__dfrtp_2": 134,
+            "sky130_fd_sc_hd__dfstp_2": 1,
+            "sky130_fd_sc_hd__inv_2": 16,
+            "sky130_fd_sc_hd__mux2_1": 115,
+            "sky130_fd_sc_hd__nand2_2": 22,
+            "sky130_fd_sc_hd__nand2b_2": 6,
+            "sky130_fd_sc_hd__nand3_2": 11,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 45,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__o211a_2": 3,
+            "sky130_fd_sc_hd__o211ai_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 2,
+            "sky130_fd_sc_hd__o21ai_2": 6,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 2,
+            "sky130_fd_sc_hd__o22ai_2": 2,
+            "sky130_fd_sc_hd__o31a_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 18,
+            "sky130_fd_sc_hd__or3_2": 5,
+            "sky130_fd_sc_hd__or3b_2": 7,
+            "sky130_fd_sc_hd__or4_2": 3,
+            "sky130_fd_sc_hd__or4b_2": 4,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 27
+         }
+      }
+   },
+      "design": {
+         "num_wires":         588,
+         "num_wire_bits":     623,
+         "num_pub_wires":     143,
+         "num_pub_wire_bits": 178,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         604,
+         "num_submodules":       0,
+         "area":              8052.723200,
+         "sequential_area":    3547.152000,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 2,
+            "sky130_fd_sc_hd__a211o_2": 6,
+            "sky130_fd_sc_hd__a21bo_2": 3,
+            "sky130_fd_sc_hd__a21o_2": 14,
+            "sky130_fd_sc_hd__a21oi_2": 14,
+            "sky130_fd_sc_hd__a221o_2": 4,
+            "sky130_fd_sc_hd__a22o_2": 14,
+            "sky130_fd_sc_hd__a2bb2o_2": 4,
+            "sky130_fd_sc_hd__a311o_2": 1,
+            "sky130_fd_sc_hd__a31o_2": 5,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__a32oi_2": 1,
+            "sky130_fd_sc_hd__and2_2": 17,
+            "sky130_fd_sc_hd__and2b_2": 4,
+            "sky130_fd_sc_hd__and3_2": 12,
+            "sky130_fd_sc_hd__and3b_2": 4,
+            "sky130_fd_sc_hd__and4_2": 1,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 4,
+            "sky130_fd_sc_hd__buf_2": 1,
+            "sky130_fd_sc_hd__conb_1": 23,
+            "sky130_fd_sc_hd__dfrtp_2": 134,
+            "sky130_fd_sc_hd__dfstp_2": 1,
+            "sky130_fd_sc_hd__inv_2": 16,
+            "sky130_fd_sc_hd__mux2_1": 115,
+            "sky130_fd_sc_hd__nand2_2": 22,
+            "sky130_fd_sc_hd__nand2b_2": 6,
+            "sky130_fd_sc_hd__nand3_2": 11,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 45,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor3b_2": 1,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__o211a_2": 3,
+            "sky130_fd_sc_hd__o211ai_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 2,
+            "sky130_fd_sc_hd__o21ai_2": 6,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 2,
+            "sky130_fd_sc_hd__o22ai_2": 2,
+            "sky130_fd_sc_hd__o31a_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 18,
+            "sky130_fd_sc_hd__or3_2": 5,
+            "sky130_fd_sc_hd__or3b_2": 7,
+            "sky130_fd_sc_hd__or4_2": 3,
+            "sky130_fd_sc_hd__or4b_2": 4,
+            "sky130_fd_sc_hd__xnor2_2": 27,
+            "sky130_fd_sc_hd__xor2_2": 27
+         }
+      }
+}
+
+139. Printing statistics.
+
+=== tt_um_das2225_dna_accel ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      588        - wires
+      623        - wire bits
+      143        - public wires
+      178        - public wire bits
+        8        - ports
+       43        - port bits
+      604 8.05E+03 cells
+        2   25.024   sky130_fd_sc_hd__a2111o_2
+        6   60.058   sky130_fd_sc_hd__a211o_2
+        3   30.029   sky130_fd_sc_hd__a21bo_2
+       14  122.618   sky130_fd_sc_hd__a21o_2
+       14  122.618   sky130_fd_sc_hd__a21oi_2
+        4   45.043   sky130_fd_sc_hd__a221o_2
+       14  140.134   sky130_fd_sc_hd__a22o_2
+        4   45.043   sky130_fd_sc_hd__a2bb2o_2
+        1   11.261   sky130_fd_sc_hd__a311o_2
+        5   43.792   sky130_fd_sc_hd__a31o_2
+        1   12.512   sky130_fd_sc_hd__a31oi_2
+        2   22.522   sky130_fd_sc_hd__a32o_2
+        1   16.266   sky130_fd_sc_hd__a32oi_2
+       17  127.622   sky130_fd_sc_hd__and2_2
+        4   35.034   sky130_fd_sc_hd__and2b_2
+       12   90.086   sky130_fd_sc_hd__and3_2
+        4   40.038   sky130_fd_sc_hd__and3b_2
+        1    10.01   sky130_fd_sc_hd__and4_2
+        1   11.261   sky130_fd_sc_hd__and4b_2
+        4   50.048   sky130_fd_sc_hd__and4bb_2
+        1    5.005   sky130_fd_sc_hd__buf_2
+       23   86.333   sky130_fd_sc_hd__conb_1
+      134 3.52E+03   sky130_fd_sc_hd__dfrtp_2
+        1   26.275   sky130_fd_sc_hd__dfstp_2
+       16   60.058   sky130_fd_sc_hd__inv_2
+      115 1.29E+03   sky130_fd_sc_hd__mux2_1
+       22  137.632   sky130_fd_sc_hd__nand2_2
+        6    52.55   sky130_fd_sc_hd__nand2b_2
+       11  110.106   sky130_fd_sc_hd__nand3_2
+        1   11.261   sky130_fd_sc_hd__nand3b_2
+       45   281.52   sky130_fd_sc_hd__nor2_2
+        2   20.019   sky130_fd_sc_hd__nor3_2
+        1   12.512   sky130_fd_sc_hd__nor3b_2
+        2   25.024   sky130_fd_sc_hd__nor4_2
+        3   30.029   sky130_fd_sc_hd__o211a_2
+        1   12.512   sky130_fd_sc_hd__o211ai_2
+        2   17.517   sky130_fd_sc_hd__o21a_2
+        6    52.55   sky130_fd_sc_hd__o21ai_2
+        1   11.261   sky130_fd_sc_hd__o21bai_2
+        2   20.019   sky130_fd_sc_hd__o22a_2
+        2   25.024   sky130_fd_sc_hd__o22ai_2
+        1    10.01   sky130_fd_sc_hd__o31a_2
+        1   12.512   sky130_fd_sc_hd__o41a_2
+       18  112.608   sky130_fd_sc_hd__or2_2
+        5   37.536   sky130_fd_sc_hd__or3_2
+        7   61.309   sky130_fd_sc_hd__or3b_2
+        3   26.275   sky130_fd_sc_hd__or4_2
+        4   40.038   sky130_fd_sc_hd__or4b_2
+       27  439.171   sky130_fd_sc_hd__xnor2_2
+       27  439.171   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\tt_um_das2225_dna_accel': 8052.723200
+     of which used for sequential elements: 3547.152000 (44.05%)
+
+140. Executing Verilog backend.
+Dumping module `\tt_um_das2225_dna_accel'.
+
+141. Executing JSON backend.

@@ -1,0 +1,43 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.odb'…
+Reading design constraints file at '/nix/store/ps0r3qpgjh1lqyqacra33rvxsjgkd874-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4
+[INFO] Setting input delay to: 4
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           14085.6 u
+legalized HPWL          14402.6 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 174 instances
+[INFO DPL-0021] HPWL before           14402.6 u
+[INFO DPL-0022] HPWL after            14085.6 u
+[INFO DPL-0023] HPWL delta               -2.2 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               110     412.90
+  Tap cell                                313     391.63
+  Buffer                                    1       5.00
+  Timing Repair Buffer                     54     475.46
+  Inverter                                 16      60.06
+  Sequential cell                         135    3547.15
+  Multi-Input combinational cell          452    4446.76
+  Total                                  1081    9338.96
+Writing OpenROAD database to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/34-openroad-detailedplacement/tt_um_das2225_dna_accel.odb'…
+Writing netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/34-openroad-detailedplacement/tt_um_das2225_dna_accel.nl.v'…
+Writing powered netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/34-openroad-detailedplacement/tt_um_das2225_dna_accel.pnl.v'…
+Writing layout to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/34-openroad-detailedplacement/tt_um_das2225_dna_accel.def'…
+Writing timing constraints to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL35/34-openroad-detailedplacement/tt_um_das2225_dna_accel.sdc'…

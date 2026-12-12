@@ -1,0 +1,27 @@
+{
+    "DESIGN_NAME": "tt_um_das2225_dna_accel",
+    "VERILOG_FILES": [
+        "dir::project.v",
+        "dir::spi_top.v",
+        "dir::spi_lite.v",
+        "dir::spi_lite_bit_counter.v",
+        "dir::spi_lite_rx.v",
+        "dir::spi_lite_tx.v",
+        "dir::spi_decoder.v",
+        "dir::dna_accelerator_top.v",
+        "dir::registers.v",
+        "dir::comparator.v",
+        "dir::similarity.v",
+        "dir::mutation_counter.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "PL_TARGET_DENSITY_PCT": 60,
+    "FP_CORE_UTIL": 50,
+    "RUN_LINTER": true,
+    "RUN_KLAYOUT_XOR": false,
+    "RUN_KLAYOUT_DRC": false,
+    "SYNTH_STRATEGY": "AREA 0",
+    "FP_SIZING": "relative",
+    "FP_ASPECT_RATIO": 1
+}

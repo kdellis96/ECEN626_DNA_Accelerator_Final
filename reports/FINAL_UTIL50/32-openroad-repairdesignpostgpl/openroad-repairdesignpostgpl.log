@@ -1,0 +1,146 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /apps/share64/rocky8/librelane/librelane-3.0.4/pdks/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/28-openroad-globalplacement/tt_um_das2225_dna_accel.odb'…
+Reading design constraints file at '/nix/store/ps0r3qpgjh1lqyqacra33rvxsjgkd874-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4
+[INFO] Setting input delay to: 4
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO RSZ-0027] Inserted 3 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.
+[INFO RSZ-0028] Inserted 1 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.
++ repair_design -verbose -max_wire_length 0 -slew_margin 20 -cap_margin 20
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       650
+       10 |     +0.0% |       0 |       0 |             0 |       640
+       20 |     +0.0% |       0 |       0 |             0 |       630
+       30 |     +0.0% |       0 |       0 |             0 |       620
+       40 |     +0.0% |       0 |       0 |             0 |       610
+       50 |     +0.0% |       0 |       0 |             0 |       600
+       60 |     +0.0% |       0 |       0 |             0 |       590
+       70 |     +0.0% |       0 |       0 |             0 |       580
+       80 |     +0.0% |       0 |       0 |             0 |       570
+       90 |     +0.0% |       0 |       0 |             0 |       560
+      100 |     +0.0% |       0 |       0 |             0 |       550
+      110 |     +0.0% |       0 |       0 |             0 |       540
+      120 |     +0.0% |       0 |       0 |             0 |       530
+      130 |     +0.0% |       0 |       0 |             0 |       520
+      140 |     +0.0% |       0 |       0 |             0 |       510
+      150 |     +0.0% |       0 |       0 |             0 |       500
+      160 |     +0.0% |       0 |       0 |             0 |       490
+      170 |     +0.1% |       0 |       1 |             1 |       480
+      180 |     +0.1% |       0 |       1 |             1 |       470
+      190 |     +0.1% |       0 |       1 |             1 |       460
+      200 |     +0.1% |       0 |       1 |             1 |       450
+      210 |     +0.1% |       0 |       1 |             1 |       440
+      220 |     +0.2% |       1 |       2 |             2 |       430
+      230 |     +0.2% |       1 |       2 |             2 |       420
+      240 |     +0.2% |       1 |       2 |             2 |       410
+      250 |     +0.2% |       1 |       2 |             2 |       400
+      260 |     +0.3% |       1 |       3 |             3 |       390
+      270 |     +0.3% |       1 |       3 |             3 |       380
+      280 |     +0.3% |       1 |       3 |             3 |       370
+      290 |     +0.3% |       1 |       3 |             3 |       360
+      300 |     +0.3% |       1 |       3 |             3 |       350
+      310 |     +0.4% |       1 |       4 |             4 |       340
+      320 |     +0.4% |       1 |       4 |             4 |       330
+      330 |     +0.4% |       1 |       4 |             4 |       320
+      340 |     +0.4% |       1 |       4 |             4 |       310
+      350 |     +0.4% |       1 |       4 |             4 |       300
+      360 |     +0.4% |       1 |       4 |             4 |       290
+      370 |     +0.4% |       1 |       4 |             4 |       280
+      380 |     +0.5% |       1 |       6 |             6 |       270
+      390 |     +0.5% |       1 |       6 |             6 |       260
+      400 |     +0.5% |       1 |       6 |             6 |       250
+      410 |     +0.5% |       1 |       6 |             6 |       240
+      420 |     +0.5% |       1 |       6 |             6 |       230
+      430 |     +0.6% |       1 |       7 |             7 |       220
+      440 |     +0.6% |       1 |       7 |             7 |       210
+      450 |     +0.6% |       1 |       7 |             7 |       200
+      460 |     +0.6% |       1 |       7 |             7 |       190
+      470 |     +0.6% |       1 |       7 |             7 |       180
+      480 |     +0.6% |       1 |       7 |             7 |       170
+      490 |     +0.6% |       1 |       7 |             7 |       160
+      500 |     +0.6% |       1 |       7 |             7 |       150
+      510 |     +0.6% |       1 |       7 |             7 |       140
+      520 |     +0.6% |       1 |       7 |             7 |       130
+      530 |     +0.6% |       1 |       7 |             7 |       120
+      540 |     +0.6% |       1 |       7 |             7 |       110
+      550 |     +1.2% |       1 |      12 |            10 |       100
+      560 |     +2.2% |       1 |      20 |            14 |        90
+      570 |     +2.2% |       1 |      20 |            14 |        80
+      580 |     +2.2% |       1 |      20 |            14 |        70
+      590 |     +5.4% |       1 |      49 |            17 |        60
+      600 |     +5.4% |       1 |      49 |            17 |        50
+      610 |     +5.4% |       1 |      49 |            17 |        40
+      620 |     +5.4% |       1 |      49 |            17 |        30
+      630 |     +5.4% |       1 |      49 |            17 |        20
+      640 |     +5.4% |       1 |      49 |            17 |        10
+      650 |     +5.4% |       1 |      49 |            17 |         0
+    final |     +5.4% |       1 |      49 |            17 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 8 slew violations.
+[INFO RSZ-0035] Found 11 fanout violations.
+[INFO RSZ-0039] Resized 1 instances.
+[INFO RSZ-0038] Inserted 49 buffers in 17 nets.
+[INFO RSZ-0042] Inserted 23 tie sky130_fd_sc_hd__conb_1 instances.
+[WARNING RSZ-0020] found 2 floating nets.
+ VGND
+ VPWR
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement       1956.9 u
+average displacement        2.0 u
+max displacement           19.2 u
+original HPWL           12251.8 u
+legalized HPWL          14396.1 u
+delta HPWL                   18 %
+
+[INFO DPL-0020] Mirrored 171 instances
+[INFO DPL-0021] HPWL before           14396.1 u
+[INFO DPL-0022] HPWL after            14082.9 u
+[INFO DPL-0023] HPWL delta               -2.2 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 304 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                92     345.33
+  Tap cell                                216     270.26
+  Buffer                                    1       5.00
+  Timing Repair Buffer                     53     467.95
+  Inverter                                 16      60.06
+  Sequential cell                         135    3547.15
+  Multi-Input combinational cell          452    4446.76
+  Total                                   965    9142.52
+Writing OpenROAD database to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.odb'…
+Writing netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.nl.v'…
+Writing powered netlist to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.pnl.v'…
+Writing layout to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.def'…
+Writing timing constraints to '/home/nanohub/kdellis/LIBRELANE/tt_um_DNA_Accel/src/runs/FINAL_UTIL50/32-openroad-repairdesignpostgpl/tt_um_das2225_dna_accel.sdc'…
